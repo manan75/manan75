@@ -67,16 +67,3 @@
 
 ---
 ---
-
-## 🌱 Currently Learning
-- Data Structures & Algorithms
-- AI system and LLMs
-- System Design Basics
-
----
-
-## 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/manan-kapkar/
-- Portfolio: https://manan-kapkar-portfolio.vercel.app
-
----
