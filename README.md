@@ -14,7 +14,7 @@
 
 ---
 
-## 📱 What I'm Building
+## 📱Live Products
 
 - **[Clipword](https://play.google.com/store/apps/details?id=com.manan75.clipword)**: save a word from any app with the sentence it came from, and it becomes a flashcard. Built solo, live on Google Play, 50+ active users. *Kotlin · Jetpack Compose · Firebase*
 - **[Readybird](https://readybird.vercel.app/)**: an AI order book for small sellers who take orders over WhatsApp, Instagram and calls. In progress. *React Native · Supabase*
@@ -65,5 +65,3 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
----
----
